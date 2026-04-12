@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(135deg, #e8f0fe 0%, #e3f2fd 50%, #ede7f6 100%);
+  min-height: 100vh;
+}
